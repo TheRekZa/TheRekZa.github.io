@@ -1,16 +1,17 @@
-# แฟ้มสะสมผลงานออนไลน์ - กิตติทัศน์ ไชยสัจ
+# แฟ้มสะสมผลงานออนไลน์ - กิติธัช ไชยสัจ (Kititach Chaiyasat)
 
-เว็บไซต์นี้ใช้ภาษาไทยและเพิ่มรูปโปรไฟล์ที่ `assets/profile.jpg` เรียบร้อยแล้ว
+เว็บไซต์ Portfolio รองรับ 2 ภาษา (ไทย/อังกฤษ) และมีรูปโปรไฟล์อยู่ใน `assets/profile.jpg`
 
-## วิธีเผยแพร่ด้วย GitHub Pages
-1. เข้าสู่ GitHub ด้วยบัญชีเดิมของคุณ
-2. สร้าง Repository แบบ Public ชื่อ `TheRekZa.github.io` (ชื่อ Repository สำหรับหน้าเว็บหลักต้องตรงกับ Username ปัจจุบัน)
-3. อัปโหลดไฟล์และโฟลเดอร์ทั้งหมดใน ZIP นี้ โดยให้ `index.html` อยู่ที่ระดับบนสุด และมีโฟลเดอร์ `assets` อยู่ข้างกัน
-4. ไปที่ Settings > Pages
-5. เลือก Deploy from a branch, Branch `main`, Folder `/(root)` แล้วกด Save
-6. เว็บไซต์จะอยู่ที่ `https://TheRekZa.github.io`
+## วิธีอัปโหลดไป GitHub Pages
+1. แตกไฟล์ ZIP นี้ก่อน
+2. เปิดโฟลเดอร์ที่แตกไฟล์แล้ว
+3. อัปโหลด **ไฟล์และโฟลเดอร์ด้านในทั้งหมด** ไปที่หน้าแรก (root) ของ Repository ไม่ใช่อัปโหลดโฟลเดอร์ชั้นนอกทั้งโฟลเดอร์
+4. ตรวจสอบว่าในหน้าแรกของ Repository เห็น `index.html` และโฟลเดอร์ `assets`
+5. เปิด `assets` แล้วตรวจสอบว่ามีไฟล์ `profile.jpg`
+6. ไปที่ Settings > Pages
+7. เลือก Deploy from a branch, Branch `main`, Folder `/(root)` แล้วกด Save
 
-หมายเหตุ: GitHub Username ยังเป็น `TheRekZa` ตามข้อมูลล่าสุดที่ผู้ใช้แจ้ง หากเปลี่ยน Username ในอนาคต ให้เปลี่ยนชื่อ Repository และลิงก์ GitHub ในเว็บไซต์ให้ตรงกันด้วย
+## Repository และ URL
+หาก GitHub Username ปัจจุบันยังเป็น `TheRekZa` ให้ใช้ Repository ชื่อ `TheRekZa.github.io` และเว็บไซต์ `https://TheRekZa.github.io`
 
-
-เว็บไซต์รองรับ 2 ภาษา: ภาษาไทยและภาษาอังกฤษ โดยกดปุ่ม EN / ไทย ที่แถบเมนูด้านบนเพื่อสลับภาษาได้ทันที
+เว็บไซต์มีปุ่ม `EN` / `ไทย` ที่แถบเมนูด้านบนสำหรับสลับภาษาได้ทันที
